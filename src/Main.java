@@ -41,8 +41,6 @@ public class Main {
 
         guessedNumber = input.nextInt();
 
-        System.out.println(numberToBeGuessed + " is guessed as " + guessedNumber);
-
         System.out.println(isGuessTrue(numberToBeGuessed, guessedNumber));
 
     }
